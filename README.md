@@ -1,3 +1,20 @@
+# AI Answerability Audit · English & Greek
+
+A fixed-scope diagnostic of **one public webpage**: five disclosed categories,
+up to three target questions, a human rendered-page check, and exactly five
+prioritized recommendations in Markdown and JSON.
+
+**€59 when paid in EUR · US$69 when paid in USD**
+
+- [See the offer and exact scope](https://verified-profit-command-center.eimaikapoiosnaisigou.chatgpt.site)
+- [Open a public, privacy-safe scope check](https://github.com/eimaikapoiosnaisigoura-ship-it/ai-answerability-audit-inquiries/issues/new?template=ai-audit.yml)
+
+Public pages only. Do not submit logins, credentials, analytics, private links,
+personal data, or confidential material. The audit does not promise retrieval,
+citations, rankings, traffic, leads, or revenue.
+
+---
+
 # CV Rescue σε 24 ώρες · Ελληνικά & English
 
 Στοχευμένο, ATS-safe rewrite βιογραφικού για **μία συγκεκριμένη θέση**, με
