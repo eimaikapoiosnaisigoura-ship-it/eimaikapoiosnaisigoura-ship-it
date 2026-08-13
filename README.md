@@ -1,13 +1,19 @@
 # AI Answerability Audit · English & Greek
 
 A fixed-scope diagnostic of **one public webpage**: five disclosed categories,
-up to three target questions, a human rendered-page check, and exactly five
-prioritized recommendations in Markdown and JSON.
+up to three target questions, an independent AI-assisted rendered-page evidence
+review, and exactly five prioritized recommendations in Markdown and JSON.
 
 **€59 when paid in EUR · US$69 when paid in USD**
 
 - [See the offer and exact scope](https://verified-profit-command-center.eimaikapoiosnaisigou.chatgpt.site)
+- [Buy the one-day US$69 service on Contra](https://contra.com/s/eORAoL3c-ai-answerability-audit-for-one-public-page)
+- [Inspect the completed 77/100 self-audit PDF](https://verified-profit-command-center.eimaikapoiosnaisigou.chatgpt.site/sample/ai-answerability-self-audit-demo.pdf)
 - [Open a public, privacy-safe scope check](https://github.com/eimaikapoiosnaisigoura-ship-it/ai-answerability-audit-inquiries/issues/new?template=ai-audit.yml)
+
+The sample audits the seller's own public page; it is not client work, a
+testimonial, or evidence of marketplace sales. Its reviewer type is disclosed
+as AI-assisted.
 
 Public pages only. Do not submit logins, credentials, analytics, private links,
 personal data, or confidential material. The audit does not promise retrieval,
