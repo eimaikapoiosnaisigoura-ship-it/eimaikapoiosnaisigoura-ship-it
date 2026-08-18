@@ -6,9 +6,8 @@ review, and exactly five prioritized recommendations in Markdown and JSON.
 
 **€59 when paid in EUR · US$69 when paid in USD**
 
-- [See the offer and exact scope](https://verified-profit-command-center.eimaikapoiosnaisigou.chatgpt.site)
-- [Buy the one-day US$69 service on Contra](https://contra.com/s/eORAoL3c-ai-answerability-audit-for-one-public-page)
-- [Inspect the completed 77/100 self-audit PDF](https://verified-profit-command-center.eimaikapoiosnaisigou.chatgpt.site/sample/ai-answerability-self-audit-demo.pdf)
+- [Message about the US$69 service on Contra](https://contra.com/s/eORAoL3c-ai-answerability-audit-for-one-public-page)
+- [Inspect the completed 77/100 self-audit proof project](https://contra.com/p/Or7XYgLE-ai-answerability-audit-self-audit-demo)
 - [Open a public, privacy-safe scope check](https://github.com/eimaikapoiosnaisigoura-ship-it/ai-answerability-audit-inquiries/issues/new?template=ai-audit.yml)
 
 The sample audits the seller's own public page; it is not client work, a
@@ -23,8 +22,9 @@ citations, rankings, traffic, leads, or revenue.
 
 # CV Rescue σε 24 ώρες · Ελληνικά & English
 
-Στοχευμένο, ATS-safe rewrite βιογραφικού για **μία συγκεκριμένη θέση**, με
-παράδοση σε 24 ώρες και σταθερή τιμή **€39**.
+Στοχευμένο, ATS-friendly rewrite βιογραφικού απλής δομής για **μία συγκεκριμένη
+θέση**, με παράδοση σε 24 ώρες μετά την επιβεβαίωση scope και πληρωμής, και
+σταθερή τιμή **€39**.
 
 Περιλαμβάνει:
 
@@ -43,6 +43,6 @@ citations, rankings, traffic, leads, or revenue.
 
 ---
 
-Focused Greek or English CV rewrite for one target role: ATS-safe Word/PDF,
-LinkedIn About, and one revision for **€39**, normally delivered within 24
-hours after scope and lawful payment are confirmed.
+Focused Greek or English CV rewrite for one target role: ATS-friendly simple
+formatting in Word/PDF, LinkedIn About, and one revision for **€39**, normally
+delivered within 24 hours after scope and lawful payment are confirmed.
